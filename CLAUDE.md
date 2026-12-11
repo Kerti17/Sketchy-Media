@@ -19,7 +19,7 @@ mkdir -p ~/.fonts && cp pipeline/fonts/*.ttf ~/.fonts/ && fc-cache -f
    `python3 pipeline/render.py spec.json pv --preview 0.2,3,8,14,19` and look at them.
 5. Render bed (visuals + burned captions + music + sfx, NO voice):
    `python3 pipeline/render.py spec.json v/<slug>_bed.mp4`
-6. Commit + push bed; use raw URL `https://raw.githubusercontent.com/Kerti17/sketchy-media/main/v/<slug>_bed.mp4`
+6. Commit + push bed; use raw URL `https://raw.githubusercontent.com/Kerti17/Sketchy-Media/main/v/<slug>_bed.mp4`
    in `vidiq_compose` (format vertical, one video scene with keepNativeAudio true, duration = bed length,
    voiceover.audioUrl = the voiceover mcpJobId, captions style none).
 7. Download result (assets.vidiq.com is allowed) → `v/<slug>_final.mp4`; check stills + audio.
