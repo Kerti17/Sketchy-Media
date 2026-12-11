@@ -1,0 +1,40 @@
+# Sketchy History Media – production repo
+
+Channel: Sketchy History Media (@sketchyhistorymedia), YouTube channelId `UCU4HLt8L_Yf4pb-sPfdX2Hg`, linked in vidIQ.
+Owner speaks Turkish; reply in Turkish, plain chat text (no card/widget UIs where avoidable).
+Stickman-only channel. Current series: **Worst Jobs in History**. 3 Shorts/day.
+
+## Setup in a fresh session
+```
+pip install --break-system-packages -q cairocffi librosa resemblyzer
+mkdir -p ~/.fonts && cp pipeline/fonts/*.ttf ~/.fonts/ && fc-cache -f
+```
+
+## Production workflow (one Short)
+1. Pick topic → owner approves.
+2. Script 4 beats per the template below (~20-23 s, 5 lines).
+3. `vidiq_voiceover_generate` with `scriptLines` (one per beat), voice **Liam** `TX3LPaxmHKxFdv7VOQHJ`.
+   Read `lines[].startSeconds/durationSeconds` → put into spec `lines`.
+4. Write `shorts/<slug>/spec.json` (format in pipeline/README.md); preview stills:
+   `python3 pipeline/render.py spec.json pv --preview 0.2,3,8,14,19` and look at them.
+5. Render bed (visuals + burned captions + music + sfx, NO voice):
+   `python3 pipeline/render.py spec.json v/<slug>_bed.mp4`
+6. Commit + push bed; use raw URL `https://raw.githubusercontent.com/Kerti17/sketchy-media/main/v/<slug>_bed.mp4`
+   in `vidiq_compose` (format vertical, one video scene with keepNativeAudio true, duration = bed length,
+   voiceover.audioUrl = the voiceover mcpJobId, captions style none).
+7. Download result (assets.vidiq.com is allowed) → `v/<slug>_final.mp4`; check stills + audio.
+8. Thumbnail: `python3 pipeline/thumb.py spec.json <scene> <t> t/thumb_<slug>.jpg "LINE ONE" "*YELLOW LINE*"`
+   Keep this cover style unless the owner approves a change.
+9. Deliver: video, thumbnail, high-CTR title, algorithm-friendly description + tags. Upload private, set thumbnail.
+
+## Fixed Short template (no deviation)
+- 0-2 s HOOK: viewer gets topic + why interesting in 2 s; surprising contrast; motion, striking visual,
+  big readable title. Whatever the title promises must be visible in the very first frame.
+- 2-6 s RISK/TENSION: seriousness/consequence in one sentence → "what happened next?"
+- 6-15 s FAST CONTEXT: only 1-2 details (date/name/place); change visual/angle every 2-3 s.
+- 15-23 s TWIST: end on an unexpected fact, cut right after the last sentence.
+- No explanation/mechanism lines after the hook; concrete surprising numbers hold retention.
+- No "like/follow/comment" CTA lines in narration. Comment prompt (e.g. "Would you survive 7 years?")
+  can be big on-screen text at the twist. Vary endings between videos.
+- Checklist: no silent/static moment >1 s; captions centered, readable, no typos; voice clearly over music.
+- One story per video, broad-appeal curiosity, clear emotion (shock/awe/anger/smile).
