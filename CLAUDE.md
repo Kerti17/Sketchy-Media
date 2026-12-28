@@ -38,3 +38,12 @@ mkdir -p ~/.fonts && cp pipeline/fonts/*.ttf ~/.fonts/ && fc-cache -f
   can be big on-screen text at the twist. Vary endings between videos.
 - Checklist: no silent/static moment >1 s; captions centered, readable, no typos; voice clearly over music.
 - One story per video, broad-appeal curiosity, clear emotion (shock/awe/anger/smile).
+
+## TOI style rules (Dec 28 2026, both channels, permanent)
+- Hook: "you/POV" (당신 / Your job...), concrete number in first line, never repeat title.
+- Recurring mascot in EVERY scene + cover. Korean: ref/mascot_ko.jpg (white round head, black topknot,
+  royal-blue jeogori, yellow sash). Image URL for referenceImages:
+  https://ai-thumbnails.s3.amazonaws.com/editor/ebb65fde-915f-4c6e-9393-322540b942cf/661b5887-9042-46b2-95cb-f3a5c55bbb35.jpeg
+- Thumbnail: mascot big in action + ONE huge number/contrast + reacting/chasing side character,
+  max ~4 words, ultra saturated. Escalating beats, callback twist ending. No romance topics.
+- Titles: "~하면 생긴 일" pattern works on Korean channel.
