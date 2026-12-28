@@ -44,6 +44,10 @@ mkdir -p ~/.fonts && cp pipeline/fonts/*.ttf ~/.fonts/ && fc-cache -f
 - Recurring mascot in EVERY scene + cover. Korean: ref/mascot_ko.jpg (white round head, black topknot,
   royal-blue jeogori, yellow sash). Image URL for referenceImages:
   https://ai-thumbnails.s3.amazonaws.com/editor/ebb65fde-915f-4c6e-9393-322540b942cf/661b5887-9042-46b2-95cb-f3a5c55bbb35.jpeg
+- English mascot "Payroll": ref/mascot_en.jpg (white round head, red flat cap, brown waistcoat; outfit
+  changes per era). referenceImages URL:
+  https://ai-thumbnails.s3.amazonaws.com/editor/ebb65fde-915f-4c6e-9393-322540b942cf/929faed1-ea79-46d6-9224-6b00e67b09c9.jpeg
+- English channel now uses the storybook style (Korean-style pipeline: render.py SEG/OV), not stickman.
 - Thumbnail: mascot big in action + ONE huge number/contrast + reacting/chasing side character,
   max ~4 words, ultra saturated. Escalating beats, callback twist ending. No romance topics.
 - Titles: "~하면 생긴 일" pattern works on Korean channel.
