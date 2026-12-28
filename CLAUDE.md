@@ -47,3 +47,12 @@ mkdir -p ~/.fonts && cp pipeline/fonts/*.ttf ~/.fonts/ && fc-cache -f
 - Thumbnail: mascot big in action + ONE huge number/contrast + reacting/chasing side character,
   max ~4 words, ultra saturated. Escalating beats, callback twist ending. No romance topics.
 - Titles: "~하면 생긴 일" pattern works on Korean channel.
+
+## LOOP HOOK (Dec 28 2026, both channels, permanent – owner's rule)
+- End and beginning are connected so the Short loops seamlessly:
+  A) last line = a question, first line = its answer  (end "...who opened the gate?" → start "The king did.")
+  or B) first line = a question, last line = its answer.
+- The last sentence must flow grammatically straight into the first sentence on replay; viewer is
+  caught off guard at the end and rewatches. No outro, no pause at the end (cut right on the question).
+- Still: first line never repeats the title; you/POV + concrete number rules stay.
+- Publish at the same time every day.
